@@ -1,0 +1,13 @@
+# Format: StudentID|StudentName|RoomNumber
+26TEU06R101|Ravi Kumar|A-101
+26TEU06R102|Priya Sharma|A-102
+26TEU06R103|Arjun Reddy|B-201
+26TEU06R104|Sneha Patel|B-202
+26TEU06R105|Kiran Kumar|C-301
+26TEU06R102|Priya Sharma|A-205
+26TEU06R106|Manoj Singh|C-302
+26TEU06R107|Divya Reddy|D-101
+ 26teu06r103 | Arjun Reddy | B-205
+26TEU06R108|Rahul Verma|D-102
+26TEU06R109|Anusha Rao|E-201
+26TEU06R110|Sandeep Naidu|E-202
